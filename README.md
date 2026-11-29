@@ -1,4 +1,4 @@
-# TurkMart — E-commerce starter prototype
+# LewisMart — E-commerce starter prototype
 
 A responsive storefront prototype for a multi-seller marketplace focused on Lodwar and wider Turkana County, Kenya. It is intentionally built with plain HTML, CSS and JavaScript so a beginner can inspect and run it without installing a framework.
 
